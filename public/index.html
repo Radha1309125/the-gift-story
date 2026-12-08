@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8d5e1">
+  <title>The Gift Story | Every Gift Tells a Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <div class="announcement">A little box of happiness, delivered with love ♡</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">♡</span><span>The Gift Story<small>EVERY GIFT TELLS A STORY</small></span></a>
+    <nav class="desktop-nav">
+      <a href="#home">Home</a><a href="#shop">Shop gifts</a><a href="#custom">Customise</a><a href="#story">Our story</a>
+    </nav>
+    <button class="cart-trigger" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span> <span>♡</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THOUGHTFUL GIFTS • PRETTY LITTLE SURPRISES</p>
+        <h1>Small gifts.<br><em>Big happiness.</em></h1>
+        <p class="hero-text">Make their day a little more magical with thoughtfully curated gift boxes, sweet treats and personal touches.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#custom">Create a custom gift</a></div>
+        <div class="hero-note"><span>✦</span> Packed with love in Rajahmundry</div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1100&q=85" alt="Beautifully wrapped pink gift with ribbon">
+        <div class="floating-note">made with<br><strong>love ♡</strong></div>
+        <span class="hero-sparkle sparkle-one">✳</span><span class="hero-sparkle sparkle-two">♡</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div>♡ <span>Made with love</span></div><div>✧ <span>Thoughtful details</span></div><div>♧ <span>Customised gifts</span></div><div>⌁ <span>Rajahmundry delivery</span></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">A GIFT FOR EVERY FEELING</p><h2>Find your <em>little joy</em></h2></div>
+        <p>Curated surprises for birthdays, love, friendship and all the moments worth celebrating.</p>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <div class="custom-image"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1000&q=85" alt="Gift box with ribbon and flowers"></div>
+      <div class="custom-panel">
+        <p class="eyebrow">MAKE IT PERSONAL</p><h2>Your gift,<br><em>your story.</em></h2>
+        <p class="muted">Build a hamper with the little things they'll love. Choose your favourites and add a heartfelt note.</p>
+        <form id="custom-form" class="custom-form">
+          <label>Choose a gift box
+            <select id="custom-box"><option value="Pink keepsake box" data-price="99">Pink keepsake box — ₹99</option><option value="Premium hamper box" data-price="149">Premium hamper box — ₹149</option></select>
+          </label>
+          <fieldset><legend>Pick your treats</legend>
+            <label class="check-row"><input type="checkbox" value="Mini teddy" data-price="120"> Mini teddy <b>₹120</b></label>
+            <label class="check-row"><input type="checkbox" value="Chocolate assortment" data-price="100"> Chocolate assortment <b>₹100</b></label>
+            <label class="check-row"><input type="checkbox" value="Scented candle" data-price="90"> Scented candle <b>₹90</b></label>
+            <label class="check-row"><input type="checkbox" value="Scrunchie" data-price="40"> Satin scrunchie <b>₹40</b></label>
+            <label class="check-row"><input type="checkbox" value="Artificial flowers" data-price="80"> Mini flower bunch <b>₹80</b></label>
+            <label class="check-row"><input type="checkbox" value="Photo prints" data-price="50"> Photo prints <b>₹50</b></label>
+          </fieldset>
+          <label>Your personal message<textarea id="custom-message" rows="2" maxlength="180" placeholder="Write a little note for someone special..."></textarea></label>
+          <div class="custom-total"><span>Estimated custom hamper</span><strong id="custom-total">₹99</strong></div>
+          <button class="button button-dark full-width" type="submit">Add custom hamper to bag</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="occasion-section section-wrap">
+      <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p><h2>Made for every <em>occasion</em></h2>
+      <div class="occasion-grid"><div>🎂<span>Birthdays</span></div><div>♡<span>Anniversaries</span></div><div>✿<span>Friendship</span></div><div>✧<span>Festivals</span></div><div>🎀<span>Just because</span></div></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Because every gift<br>has a <em>story.</em></h2></div>
+      <p>The Gift Story is all about making people feel loved. From tiny surprises to thoughtfully packed hampers, we bring together pretty details and personal touches to make every occasion memorable. Based in Bommuru, Rajahmundry.</p>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">LET'S MAKE SOMEONE SMILE</p><h2>Have a special idea?</h2><p>Tell us what you're imagining. We'll help you make it gift-worthy.</p>
+      <a class="button button-light" id="custom-whatsapp" href="#">Chat with us on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home">The Gift Story ♡</a><p>Small gifts. Big happiness.</p><p class="footer-small">Bommuru, Rajahmundry · <a href="https://instagram.com/thegiftstory.rjy" target="_blank" rel="noreferrer">@thegiftstory.rjy</a></p><small>© <span id="year"></span> The Gift Story. Made with love.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR LITTLE TREASURES</p><h2>Your bag <em>♡</em></h2></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"><div class="empty-cart">Your bag is waiting for a little joy ♡</div></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><p class="shipping-note">Delivery charges, if any, will be confirmed on WhatsApp.</p><button class="button button-dark full-width" id="checkout-button">Continue to checkout</button><button class="whatsapp-button full-width" id="whatsapp-button">Order through WhatsApp</button><p class="secure-note">♡ Secure online payment available when checkout is configured</p></div>
+  </aside>
+
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card"><button class="icon-button modal-close" id="close-checkout" aria-label="Close">×</button><p class="eyebrow">ALMOST YOURS</p><h2>Delivery <em>details</em></h2>
+      <form id="checkout-form">
+        <label>Full name<input id="customer-name" required placeholder="Your name"></label>
+        <label>Phone number<input id="customer-phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number"></label>
+        <label>Delivery address<textarea id="customer-address" required rows="3" placeholder="House / street / area / city"></textarea></label>
+        <button class="button button-dark full-width" type="submit">Pay securely</button>
+        <p class="secure-note">Payment is processed through Razorpay after the store owner configures the payment account.</p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
